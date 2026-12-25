@@ -3,6 +3,26 @@ const siteNav = document.querySelector("#site-nav");
 const menuClose = document.querySelector(".menu-close");
 const menuBackdrop = document.querySelector(".menu-backdrop");
 const currentYear = document.querySelector("#current-year");
+const revealItems = document.querySelectorAll("[data-reveal]");
+
+if (
+  revealItems.length > 0
+  && "IntersectionObserver" in window
+  && !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+) {
+  document.documentElement.classList.add("motion-ready");
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealItems.forEach((item) => revealObserver.observe(item));
+}
 
 if (menuToggle && siteNav && menuClose && menuBackdrop) {
   const setMenuOpen = (isOpen) => {

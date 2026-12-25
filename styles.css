@@ -123,7 +123,7 @@ button:focus-visible {
 .brand-name span {
   margin-top: 4px;
   color: #788177;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.18em;
 }
@@ -352,7 +352,7 @@ h2 em {
   gap: 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
   color: #aab7aa;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .hero-bottom-line {
@@ -552,7 +552,7 @@ h2 em {
 .practice-caveat {
   margin: 16px 0 0;
   color: #9eac9f;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .focus-section {
@@ -613,7 +613,7 @@ h2 em {
 .focus-list p {
   margin: 4px 0 0;
   color: #59655c;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.7;
 }
 
@@ -679,7 +679,7 @@ h2 em {
 .why-card p {
   margin: 0;
   color: #bdc7bb;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.75;
 }
 
@@ -724,7 +724,7 @@ h2 em {
 
 .experience-card span {
   color: #667268;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -732,7 +732,7 @@ h2 em {
 .experience-location {
   margin: 14px 0 0;
   color: #667268;
-  font-size: 10px;
+  font-size: 12px;
   text-align: right;
 }
 
@@ -879,7 +879,7 @@ h2 em {
   position: absolute;
   bottom: 22px;
   color: #667268;
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.22em;
 }
@@ -983,7 +983,7 @@ h2 em {
 .contact-item small {
   margin-bottom: 2px;
   color: #aab7aa;
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.18em;
 }
 
@@ -1025,7 +1025,7 @@ h2 em {
 
 .aside-name {
   color: #aab7aa;
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.2em;
 }
@@ -1050,12 +1050,12 @@ h2 em {
 
 .footer-main > p {
   color: #aab7aa;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .back-top {
   color: #d7ded5;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .back-top span {
@@ -1070,7 +1070,7 @@ h2 em {
   justify-content: space-between;
   gap: 30px;
   color: #9eac9f;
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .footer-bottom p {
@@ -1510,5 +1510,18 @@ h2 em {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.motion-ready [data-reveal] {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 500ms ease, transform 500ms ease;
+  }
+
+  html.motion-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
