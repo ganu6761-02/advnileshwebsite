@@ -107,8 +107,16 @@ button:focus-visible {
   place-items: center;
   border: 1px solid var(--copper);
   color: var(--copper);
-  font-family: var(--serif);
-  font-size: 16px;
+}
+
+.brand-icon {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 5;
 }
 
 .brand-name {
@@ -261,6 +269,12 @@ h2 {
   letter-spacing: 0.04em;
 }
 
+.hero-name {
+  display: block;
+  color: #d9b36c;
+  white-space: nowrap;
+}
+
 .hero h1 em,
 h2 em {
   color: var(--copper);
@@ -268,6 +282,7 @@ h2 em {
 }
 
 .hero h1 em {
+  color: inherit;
   font-style: normal;
 }
 
@@ -1285,7 +1300,7 @@ h2 em {
   }
 
   .hero h1 {
-    font-size: clamp(60px, 8vw, 76px);
+    font-size: clamp(42px, 10.5vw, 76px);
   }
 
   .hero-intro {
